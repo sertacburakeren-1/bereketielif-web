@@ -1,0 +1,1086 @@
+{
+  "revision": 3,
+  "values": [
+    [
+      0,
+      9000
+    ],
+    [
+      1,
+      9000
+    ],
+    [
+      2,
+      11000
+    ],
+    [
+      3,
+      9000
+    ],
+    [
+      4,
+      20000
+    ],
+    [
+      5,
+      17000
+    ],
+    [
+      6,
+      22000
+    ],
+    [
+      7,
+      25000
+    ],
+    [
+      8,
+      27000
+    ],
+    [
+      9,
+      35000
+    ],
+    [
+      10,
+      40000
+    ],
+    [
+      11,
+      42000
+    ],
+    [
+      12,
+      44000
+    ],
+    [
+      13,
+      45000
+    ],
+    [
+      18,
+      45000
+    ],
+    [
+      19,
+      40000
+    ],
+    [
+      20,
+      32000
+    ],
+    [
+      21,
+      25000
+    ],
+    [
+      22,
+      30000
+    ],
+    [
+      23,
+      34000
+    ],
+    [
+      24,
+      35000
+    ],
+    [
+      25,
+      40000
+    ],
+    [
+      26,
+      150000
+    ],
+    [
+      27,
+      18000
+    ],
+    [
+      28,
+      18000
+    ],
+    [
+      31,
+      18000
+    ],
+    [
+      32,
+      18000
+    ],
+    [
+      35,
+      36000
+    ],
+    [
+      36,
+      35000
+    ],
+    [
+      37,
+      35000
+    ],
+    [
+      38,
+      30000
+    ],
+    [
+      39,
+      35000
+    ],
+    [
+      40,
+      36000
+    ],
+    [
+      41,
+      30000
+    ],
+    [
+      42,
+      30000
+    ],
+    [
+      43,
+      30000
+    ],
+    [
+      44,
+      30000
+    ],
+    [
+      45,
+      30000
+    ],
+    [
+      46,
+      30000
+    ],
+    [
+      47,
+      30000
+    ],
+    [
+      48,
+      32000
+    ],
+    [
+      49,
+      30000
+    ],
+    [
+      50,
+      30000
+    ],
+    [
+      51,
+      30000
+    ],
+    [
+      52,
+      35000
+    ],
+    [
+      53,
+      35000
+    ],
+    [
+      54,
+      31000
+    ],
+    [
+      55,
+      31000
+    ],
+    [
+      56,
+      35000
+    ],
+    [
+      57,
+      35000
+    ],
+    [
+      58,
+      35000
+    ],
+    [
+      59,
+      35000
+    ],
+    [
+      60,
+      35000
+    ],
+    [
+      61,
+      41000
+    ],
+    [
+      62,
+      45000
+    ],
+    [
+      63,
+      45000
+    ],
+    [
+      64,
+      45000
+    ],
+    [
+      65,
+      45000
+    ],
+    [
+      66,
+      36000
+    ],
+    [
+      67,
+      27000
+    ],
+    [
+      68,
+      28000
+    ],
+    [
+      69,
+      28000
+    ],
+    [
+      70,
+      28000
+    ],
+    [
+      71,
+      28000
+    ],
+    [
+      72,
+      28000
+    ],
+    [
+      73,
+      28000
+    ],
+    [
+      74,
+      28000
+    ],
+    [
+      75,
+      28000
+    ],
+    [
+      76,
+      30000
+    ],
+    [
+      77,
+      28000
+    ],
+    [
+      78,
+      28000
+    ],
+    [
+      79,
+      28000
+    ],
+    [
+      80,
+      30000
+    ],
+    [
+      81,
+      28000
+    ],
+    [
+      82,
+      28000
+    ],
+    [
+      83,
+      32000
+    ],
+    [
+      94,
+      8000
+    ],
+    [
+      95,
+      8000
+    ],
+    [
+      96,
+      15000
+    ],
+    [
+      97,
+      20000
+    ],
+    [
+      98,
+      19000
+    ],
+    [
+      99,
+      20000
+    ],
+    [
+      100,
+      40000
+    ],
+    [
+      101,
+      41000
+    ],
+    [
+      102,
+      30000
+    ],
+    [
+      103,
+      40000
+    ],
+    [
+      105,
+      45000
+    ],
+    [
+      106,
+      30000
+    ],
+    [
+      107,
+      42000
+    ],
+    [
+      108,
+      45000
+    ],
+    [
+      109,
+      41000
+    ],
+    [
+      110,
+      45000
+    ],
+    [
+      111,
+      15000
+    ],
+    [
+      112,
+      29000
+    ],
+    [
+      113,
+      26000
+    ],
+    [
+      114,
+      28000
+    ],
+    [
+      115,
+      33000
+    ],
+    [
+      116,
+      20000
+    ],
+    [
+      117,
+      30000
+    ],
+    [
+      118,
+      26000
+    ],
+    [
+      119,
+      20000
+    ],
+    [
+      120,
+      41000
+    ],
+    [
+      121,
+      41000
+    ],
+    [
+      122,
+      41000
+    ],
+    [
+      123,
+      15000
+    ],
+    [
+      125,
+      36000
+    ],
+    [
+      126,
+      50000
+    ]
+  ],
+  "products": [
+    {
+      "id": "custom-c3cdec7d-7945-45dc-a01d-c0220688b104",
+      "categoryId": "kahvalti",
+      "name": "Domates Çorbası",
+      "note": "",
+      "price": 8000
+    },
+    {
+      "id": "custom-5923e7b9-c6de-4437-8086-06eb19c88a1a",
+      "categoryId": "kahvalti",
+      "name": "Düğün Çorbası",
+      "note": "",
+      "price": 8000
+    },
+    {
+      "id": "custom-05d656bb-10d9-4068-b610-9f41cbda119a",
+      "categoryId": "kahvalti",
+      "name": "İncik Paça Çorbası",
+      "note": "",
+      "price": 19000
+    },
+    {
+      "id": "custom-c64b9142-94d4-4ee4-a9a7-8742ebef63d0",
+      "categoryId": "salata-tatli",
+      "name": "Helva",
+      "note": "",
+      "price": 2500
+    },
+    {
+      "id": "custom-98a3b81e-4c53-4ade-8cd7-14de804806dc",
+      "categoryId": "kahvalti",
+      "name": "Serpme Kahvaltı",
+      "note": "",
+      "price": 55000
+    },
+    {
+      "id": "custom-f0d9f13b-09b5-4133-90bb-d06cd9a84a10",
+      "categoryId": "kahvalti",
+      "name": "Kaşarlı Omlet",
+      "note": "",
+      "price": 19000
+    },
+    {
+      "id": "custom-13be642d-464e-4027-a3af-bfdfdb0f1fa5",
+      "categoryId": "kahvalti",
+      "name": "Tereyağı ve Bal",
+      "note": "",
+      "price": 9000
+    },
+    {
+      "id": "custom-30939207-9823-48c9-9f7d-c97ca3ee5ddd",
+      "categoryId": "kahvalti",
+      "name": "Lahana Çorbası",
+      "note": "",
+      "price": 8000
+    },
+    {
+      "id": "custom-7e9bc6cd-6e3a-4771-b842-d496c8742b15",
+      "categoryId": "kahvalti",
+      "name": "Cips",
+      "note": "",
+      "price": 10000
+    },
+    {
+      "id": "custom-93c2ad92-25c8-4746-b900-8c44c64a8a50",
+      "categoryId": "kahvalti",
+      "name": "Zeytin Peynir Tabağı",
+      "note": "",
+      "price": 13000
+    },
+    {
+      "id": "custom-6a294efc-e064-4c17-88ae-00d562881079",
+      "categoryId": "kahvalti",
+      "name": "Karışık Omlet",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-17dfb750-fd44-49fe-9973-b9b6b454b677",
+      "categoryId": "kahvalti",
+      "name": "Haşlanmış Yumurta",
+      "note": "",
+      "price": 2000
+    },
+    {
+      "id": "custom-e2ffacf3-3cce-4607-ba2a-fee1496c8dc3",
+      "categoryId": "kahvalti",
+      "name": "Pastırmalı Omlet",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-7fe31a81-12a8-41dc-8719-3205e5af07e2",
+      "categoryId": "kahvalti",
+      "name": "Sucuklu Omlet",
+      "note": "",
+      "price": 24000
+    },
+    {
+      "id": "custom-4a2b7432-d8c1-4b07-bfe5-0c3babfb6a87",
+      "categoryId": "kahvalti",
+      "name": "Kavurma",
+      "note": "",
+      "price": 25000
+    },
+    {
+      "id": "custom-5d2279cb-80ab-4c0c-8711-955aab4c9351",
+      "categoryId": "kahvalti",
+      "name": "Sahanda Yumurta",
+      "note": "",
+      "price": 12000
+    },
+    {
+      "id": "custom-8ce05812-fa16-4398-8e19-e3777098f378",
+      "categoryId": "kahvalti",
+      "name": "Kavurmalı Çorba",
+      "note": "",
+      "price": 17000
+    },
+    {
+      "id": "custom-6dbd7971-f469-412d-bf5c-99399aa73b46",
+      "categoryId": "kahvalti",
+      "name": "Çökelekli Omlet",
+      "note": "",
+      "price": 19000
+    },
+    {
+      "id": "custom-1ec8b347-edc7-4878-9748-4eef22e21abe",
+      "categoryId": "kahvalti",
+      "name": "Börek",
+      "note": "",
+      "price": 3000
+    },
+    {
+      "id": "custom-5bc45170-fb60-4bbb-bd11-3d2ef54202f5",
+      "categoryId": "kahvalti",
+      "name": "Simit",
+      "note": "",
+      "price": 1000
+    },
+    {
+      "id": "custom-7cd7c8c4-f04c-498f-af27-471604a76511",
+      "categoryId": "doner",
+      "name": "Az Pilav Üstü Döner",
+      "note": "",
+      "price": 37000
+    },
+    {
+      "id": "custom-904fb343-c4a3-4aae-b1b6-e29c31e47d4e",
+      "categoryId": "doner",
+      "name": "Az Pilav Üstü Az Döner",
+      "note": "",
+      "price": 33000
+    },
+    {
+      "id": "custom-9d2dde8f-46be-48b6-94dc-12a5672e34c4",
+      "categoryId": "doner",
+      "name": "Dürüm (100 g)",
+      "note": "",
+      "price": 32000
+    },
+    {
+      "id": "custom-c2c3ae34-9772-496c-9ad6-636a4134299f",
+      "categoryId": "doner",
+      "name": "Dürüm (75 g)",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-58213c84-fbb8-4f1b-8dc6-d751bf571a5a",
+      "categoryId": "doner",
+      "name": "3 Lavaş Döner",
+      "note": "",
+      "price": 22000
+    },
+    {
+      "id": "custom-5be02f67-639a-4e89-b5e5-88df0a6fe9cd",
+      "categoryId": "doner",
+      "name": "İç Pilav Üstü Döner",
+      "note": "",
+      "price": 42000
+    },
+    {
+      "id": "custom-863fcc85-7410-458b-8c1e-e81a6b50ab43",
+      "categoryId": "doner",
+      "name": "Az İç Pilav Üstü Az Döner",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-03ef2098-7acc-4241-9f9a-bd8b4e79efc3",
+      "categoryId": "doner",
+      "name": "Az İç Pilav Üstü Döner",
+      "note": "",
+      "price": 34500
+    },
+    {
+      "id": "custom-626592b8-675d-4636-a1c9-44eeda6ae3dc",
+      "categoryId": "doner",
+      "name": "2,5 Lavaş Döner",
+      "note": "",
+      "price": 22000
+    },
+    {
+      "id": "custom-310aa7f2-2f4b-4ecb-a96b-7d4b8881c1f9",
+      "categoryId": "doner",
+      "name": "1,5 Lavaş Döner",
+      "note": "",
+      "price": 20000
+    },
+    {
+      "id": "custom-7cf18094-6c84-4558-871f-0149be750d46",
+      "categoryId": "yemekler",
+      "name": "Taze Fasulye",
+      "note": "",
+      "price": 20000
+    },
+    {
+      "id": "custom-37ccb11a-04d3-4333-8d02-79fa71da9e31",
+      "categoryId": "yemekler",
+      "name": "Biber Dolma",
+      "note": "",
+      "price": 23000
+    },
+    {
+      "id": "custom-64cc0519-d4eb-4ce8-a28c-562de924e679",
+      "categoryId": "yemekler",
+      "name": "Mevsim Türlü",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-156b6ee4-c5d4-4574-8ea5-7c91fad999cf",
+      "categoryId": "yemekler",
+      "name": "Karnabahar Kızartması",
+      "note": "",
+      "price": 20000
+    },
+    {
+      "id": "custom-dbbd8254-0350-49e6-8b7a-6540b5de7c57",
+      "categoryId": "yemekler",
+      "name": "Kıymalı Ispanak",
+      "note": "",
+      "price": 20000
+    },
+    {
+      "id": "custom-dc7f1036-35b8-49b7-a62d-a412ecc5c55d",
+      "categoryId": "yemekler",
+      "name": "Makarna",
+      "note": "",
+      "price": 7000
+    },
+    {
+      "id": "custom-0497ed3d-500e-4a24-9529-0906454120a0",
+      "categoryId": "yemekler",
+      "name": "Sebzeli Pilav",
+      "note": "",
+      "price": 11000
+    },
+    {
+      "id": "custom-9635daaa-ebdb-4d7e-9937-401e97e9dcd6",
+      "categoryId": "yemekler",
+      "name": "Meyveli Pilav",
+      "note": "",
+      "price": 13000
+    },
+    {
+      "id": "custom-ed4eb45f-8e3f-4283-a513-4f0c0296435a",
+      "categoryId": "izgaralar",
+      "name": "Tavuk Sarma Izgara",
+      "note": "",
+      "price": 27500
+    },
+    {
+      "id": "custom-8d8dd991-f60b-4e52-a7e0-7f005bee3f5c",
+      "categoryId": "yemekler",
+      "name": "Bayburt Tava",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-2c3a5c19-99ba-4b2f-a4fe-aa27436e3d93",
+      "categoryId": "yemekler",
+      "name": "Barbunya Fasulye",
+      "note": "",
+      "price": 23000
+    },
+    {
+      "id": "custom-c78f93f3-fe73-4b50-b5a3-0ab2075ec23d",
+      "categoryId": "yemekler",
+      "name": "Hünkar Beğendi",
+      "note": "",
+      "price": 36000
+    },
+    {
+      "id": "custom-e41e34a1-1eb4-4095-9c2e-60e39e02dd95",
+      "categoryId": "yemekler",
+      "name": "Ciğer Sarma",
+      "note": "",
+      "price": 27500
+    },
+    {
+      "id": "custom-02e6bca1-c95c-4aa1-9b47-6e153fdd3c7e",
+      "categoryId": "kebaplar",
+      "name": "Parmak Kebap",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-c5d1edee-84db-49f5-a855-ea06cabd840a",
+      "categoryId": "yemekler",
+      "name": "Tavuklu Pilav",
+      "note": "",
+      "price": 10000
+    },
+    {
+      "id": "custom-24d71ebd-b9b7-42a1-9981-25d88c50dad5",
+      "categoryId": "kebaplar",
+      "name": "Tunus Kebabı",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-5db5cbdd-02d3-4915-9a92-b1a49f19cc26",
+      "categoryId": "yemekler",
+      "name": "Püre",
+      "note": "",
+      "price": 6000
+    },
+    {
+      "id": "custom-3dc82204-37ba-47a6-bc60-064c43f3b384",
+      "categoryId": "yemekler",
+      "name": "Pırasa",
+      "note": "",
+      "price": 8000
+    },
+    {
+      "id": "custom-2a50fb47-a19e-4bee-adf7-1f2ebde699d2",
+      "categoryId": "kebaplar",
+      "name": "Çanak Kebabı",
+      "note": "",
+      "price": 25000
+    },
+    {
+      "id": "custom-54d36f67-ab61-4402-b5f9-12eea441be3f",
+      "categoryId": "kebaplar",
+      "name": "İslim Kebap",
+      "note": "",
+      "price": 34000
+    },
+    {
+      "id": "custom-2f17e67e-19dd-47a9-83ec-41739be8d9ed",
+      "categoryId": "kebaplar",
+      "name": "Sandal Kebap",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-e291aa12-1271-4436-8a1e-6febb3aba6b5",
+      "categoryId": "kebaplar",
+      "name": "Çömlek Kebap",
+      "note": "",
+      "price": 31000
+    },
+    {
+      "id": "custom-6141feab-74c9-4fa0-bad8-8419bf0e3e15",
+      "categoryId": "kebaplar",
+      "name": "Tencere Kebap",
+      "note": "",
+      "price": 36000
+    },
+    {
+      "id": "custom-47b3a08b-0d42-4f85-908a-4200dfb6cd01",
+      "categoryId": "kebaplar",
+      "name": "Azeri Kebabı",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-ec11c7f2-6da8-4d35-83f0-a0e4f0ea8fe1",
+      "categoryId": "kebaplar",
+      "name": "Yaprak Kebabı",
+      "note": "",
+      "price": 35000
+    },
+    {
+      "id": "custom-048316d7-ae33-4136-b5a3-ae412b8d3146",
+      "categoryId": "kebaplar",
+      "name": "Patlıcan Sarma",
+      "note": "",
+      "price": 33000
+    },
+    {
+      "id": "custom-87d5ca7b-fe20-4360-8cc4-2bcd430c7a10",
+      "categoryId": "tandir",
+      "name": "Kayseri Tava",
+      "note": "",
+      "price": 31000
+    },
+    {
+      "id": "custom-04ae14b2-ad55-475b-b746-65e3009f4924",
+      "categoryId": "tandir",
+      "name": "Kayseri Yağlaması",
+      "note": "",
+      "price": 25000
+    },
+    {
+      "id": "custom-b8950138-c36c-491a-a8c6-2de01be2fc70",
+      "categoryId": "tandir",
+      "name": "Hindi Saç Kavurma",
+      "note": "",
+      "price": 33000
+    },
+    {
+      "id": "custom-2c1d19df-1483-4479-97ee-9e359f52fa3b",
+      "categoryId": "tandir",
+      "name": "Sebzeli Güveç",
+      "note": "",
+      "price": 35000
+    },
+    {
+      "id": "custom-f1bd0eef-071d-4a6f-a238-e0dae99a5918",
+      "categoryId": "tavuk",
+      "name": "Piliç Roti",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-c285ec4f-aa77-479c-a316-535b0c7d90f4",
+      "categoryId": "tavuk",
+      "name": "Milföylü Tavuk",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-9bedf65f-7c01-47e5-81b3-4cf44481661d",
+      "categoryId": "tavuk",
+      "name": "Tavuk Tantuni",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-2842b52b-eb5b-4194-b838-c7ee9e8e7c92",
+      "categoryId": "izgaralar",
+      "name": "Izgara Tavuk Şiş",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-fcaa2ca5-941a-48d8-b4a0-0de9272dc9b2",
+      "categoryId": "izgaralar",
+      "name": "Izgara Tavuk Kanat",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-820afb70-2893-4952-b3ab-d7128e2479a0",
+      "categoryId": "izgaralar",
+      "name": "Urfa Kebap",
+      "note": "",
+      "price": 32000
+    },
+    {
+      "id": "custom-97d7b4ae-e873-4bba-9b74-0f187ad5c0ff",
+      "categoryId": "izgaralar",
+      "name": "Urfa Yoğurtlu",
+      "note": "",
+      "price": 35000
+    },
+    {
+      "id": "custom-d4f35484-86d8-4c9f-9f87-4c3740cd40c8",
+      "categoryId": "izgaralar",
+      "name": "Izgara Sarma Beyti",
+      "note": "",
+      "price": 40000
+    },
+    {
+      "id": "custom-a5110083-22da-40c3-805f-46849643d46b",
+      "categoryId": "izgaralar",
+      "name": "Izgara Kiremit Beyti",
+      "note": "",
+      "price": 40000
+    },
+    {
+      "id": "custom-e37de731-aa65-4f4a-b531-646cc07a4993",
+      "categoryId": "izgaralar",
+      "name": "Izgara Ciğer Şiş",
+      "note": "",
+      "price": 35000
+    },
+    {
+      "id": "custom-7a44dee5-e67a-4ec1-bcd2-054e4e80b4bf",
+      "categoryId": "izgaralar",
+      "name": "Izgara Patlıcan Kebabı",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-fbe434db-d007-4a66-8103-4bd5699f0e7a",
+      "categoryId": "izgaralar",
+      "name": "Izgara Et Tabağı",
+      "note": "",
+      "price": 37500
+    },
+    {
+      "id": "custom-ce226884-c22e-4bf5-af20-f1c9d2ed8dee",
+      "categoryId": "izgaralar",
+      "name": "Tavuk Izgara",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-9c8c6349-58cf-41e6-b265-d68909d2327e",
+      "categoryId": "izgaralar",
+      "name": "Izgara Kaşarlı Köfte",
+      "note": "",
+      "price": 40000
+    },
+    {
+      "id": "custom-938aff7e-fd50-4407-98b2-fcbade691ed6",
+      "categoryId": "izgaralar",
+      "name": "Izgara Et Çöp Şiş",
+      "note": "",
+      "price": 28000
+    },
+    {
+      "id": "custom-49ac0fbd-a056-48d8-9e39-2bb7430f66ff",
+      "categoryId": "izgaralar",
+      "name": "Izgara Tavuk Çöp Şiş",
+      "note": "",
+      "price": 29000
+    },
+    {
+      "id": "custom-36b7228a-f765-4f7a-ace8-021cdc71108c",
+      "categoryId": "izgaralar",
+      "name": "Et Pirzola",
+      "note": "",
+      "price": 40000
+    },
+    {
+      "id": "custom-2b5cdc7f-a184-461d-8d39-41839a6accfc",
+      "categoryId": "izgaralar",
+      "name": "Izgara Şiş Köfte",
+      "note": "",
+      "price": 40000
+    },
+    {
+      "id": "custom-06f52950-777b-40ca-a2e0-cfd77085c017",
+      "categoryId": "salata-tatli",
+      "name": "Tavuklu Salata",
+      "note": "",
+      "price": 30000
+    },
+    {
+      "id": "custom-d6cb32f2-9914-4de5-8e88-3f85c6266d56",
+      "categoryId": "izgaralar",
+      "name": "Bütün Ekmek Tavuk Şiş",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-aec44c3f-dbd2-485d-b93b-97e340d26eb4",
+      "categoryId": "izgaralar",
+      "name": "Yarım Ekmek Tavuk Şiş",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-ca47bf7f-23da-40bf-ae84-6165fed8b811",
+      "categoryId": "izgaralar",
+      "name": "Çift Lavaş Tavuk Şiş",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-3c928d9b-7bd1-4e5d-9fe7-f46493b9bf8b",
+      "categoryId": "izgaralar",
+      "name": "Dürüm Tavuk Şiş",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-a004b02d-d6e9-4a0d-89e2-92706712e3e6",
+      "categoryId": "izgaralar",
+      "name": "2,5 Lavaş Tavuk Izgara",
+      "note": "",
+      "price": 19000
+    },
+    {
+      "id": "custom-47917b2e-46d3-4eeb-9f19-2cfc1b08e0ec",
+      "categoryId": "izgaralar",
+      "name": "2,5 Lavaş Tavuk Şiş",
+      "note": "",
+      "price": 19000
+    },
+    {
+      "id": "custom-77181c6e-ab9e-42c5-bbeb-7016e2b45929",
+      "categoryId": "izgaralar",
+      "name": "1,5 Lavaş Tavuk Izgara",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-db997e62-8f63-4ff2-9712-95aea1b8ac75",
+      "categoryId": "izgaralar",
+      "name": "1,5 Lavaş Tavuk Şiş",
+      "note": "",
+      "price": 18000
+    },
+    {
+      "id": "custom-97807f1a-2c62-450d-b0ed-625dc81c5725",
+      "categoryId": "izgaralar",
+      "name": "Köfte (1 kg)",
+      "note": "",
+      "price": 130000
+    },
+    {
+      "id": "custom-61b334ac-5e46-4bfc-a251-c9e3fdbae0d9",
+      "categoryId": "izgaralar",
+      "name": "Tavuk (1 kg)",
+      "note": "",
+      "price": 120000
+    },
+    {
+      "id": "custom-d2a93322-53cd-439b-bed7-d50abbca68bd",
+      "categoryId": "izgaralar",
+      "name": "Köfte (500 g)",
+      "note": "",
+      "price": 75000
+    },
+    {
+      "id": "custom-f211aae9-938e-4040-bc71-4cc7f1824df9",
+      "categoryId": "izgaralar",
+      "name": "Tavuk (500 g)",
+      "note": "",
+      "price": 65000
+    },
+    {
+      "id": "custom-2751fa33-beea-4850-b32d-91f715cc8068",
+      "categoryId": "izgaralar",
+      "name": "Kuzu Pirzola (1 kg)",
+      "note": "",
+      "price": 85000
+    },
+    {
+      "id": "custom-4676f030-933d-45b4-afb5-bc39d93c96ee",
+      "categoryId": "izgaralar",
+      "name": "Kuzu Pirzola (500 g)",
+      "note": "",
+      "price": 50000
+    }
+  ]
+}
